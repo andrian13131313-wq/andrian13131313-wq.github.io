@@ -1,6 +1,6 @@
 {
  "title": "Цифрова Фармакологія ВМІ. Марченко",
- "updated": "03.12.2026",
+ "updated": "04.12.2026",
  "groups": [
   {
    "id": "farm",
@@ -103,6 +103,25 @@
      "test": "/krok-antimicrobials/gom.html",
      "book": "/krok-antimicrobials/Підручник_Гомеостаз_2027.html",
      "trainer": "/krok-antimicrobials/Тренажер_Гомеостаз_2027.html",
+     "extra": []
+    },
+    {
+     "title": "Взаємодія лікарських засобів",
+     "desc": "Індивідуальні особливості пацієнта й дія ліків · взаємодія ЛЗ · ліки та їжа · картки, практичні завдання й тести ЄДКІ",
+     "book": "/krok-antimicrobials/Vzaiemodiia_LZ.html",
+     "trainer": "/krok-antimicrobials/Vzaiemodiia_LZ_Trenazher.html",
+     "extra": [
+      [
+       "Покажчик термінів",
+       "/krok-antimicrobials/Vzaiemodiia_LZ_Terminy.html"
+      ]
+     ]
+    },
+    {
+     "title": "Побічні реакції лікарських засобів",
+     "desc": "Поліпрагмазія · класифікація побічних реакцій · токсична дія та отруєння · картки, тести й кейси",
+     "book": "/krok-antimicrobials/Pobichni_reaktsii_LZ.html",
+     "trainer": "/krok-antimicrobials/Pobichni_reaktsii_LZ_Trenazher.html",
      "extra": []
     }
    ]
